@@ -35,7 +35,6 @@ namespace Common
         return new_thread;
     }
 
-
 }
 
 
